@@ -25,4 +25,6 @@ app.UseAuthorization();
 
 app.MapControllers();
 
+app.MapGet("/", () => "Todo Management API is running...");
+
 app.Run();
